@@ -134,11 +134,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795249095,
-        "narHash": "sha256-8JDgyVvWUZg5m9hNlL8Ge9aT647ng3Ukc8NPMiKNTPQ=",
+        "lastModified": 1797024251,
+        "narHash": "sha256-9VCZAHS3oQT7vzDKhjNkBHUmtvBx/83xRaDsR0+qYyc=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "93a9ed0a866099a230ed5146a5bb7d16fd5c9b14",
+        "rev": "5845f98838c97f955775009bea141c8e442b692c",
         "type": "github"
       },
       "original": {
@@ -246,7 +246,7 @@
     "sysinternals": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-958+/H1do2zA5zLTnJVkSnQ6WhlkNk2F1rcEZOvrNFw=",
+        "narHash": "sha256-hnw7wfvurSatepUPa3J/DzNQFby6ArB/z33N8Tpxwjk=",
         "type": "file",
         "url": "https://download.sysinternals.com/files/SysinternalsSuite.zip"
       },
