@@ -417,7 +417,7 @@ DEPENDENCIES = [
     ),
     Dependency(
         name="chisel",
-        version="1.12.0",
+        version="1.13.1",
         urls=[
             "https://github.com/jpillora/chisel/releases/download/v{version}/chisel_{version}_windows_amd64.zip",
             "https://github.com/jpillora/chisel/releases/download/v{version}/chisel_{version}_linux_amd64.gz",
